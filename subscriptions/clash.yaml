@@ -4,189 +4,297 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-1875022945
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.51.18
-  type: ss
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  persistent-keepalive: '5'
+  port: 4500
+  private-key: 2DpN1E4RZmiBm7x2vlr6vFcIkjixfcTYZtGMlKYPZEM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 125
+  - 168
+  - 120
+  server: 162.159.192.7
+  type: wireguard
   udp: true
-- name: 🇺🇸US_50|1.4MB/s|A004-260618 [16f4c5e97fb4]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.51.18
-  sub_tag: A004-260618
-  type: ss
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+  name: ❓Other_1|2.8MB/s [dcc2573f92a5d13a]
+- name: 🇺🇸US_26|3.0MB/s
+  password: None
+  port: 9002
+  server: 138.199.35.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: 🇺🇸US_43|410KB/s|R002-260618 [2d2bb008072d]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
   udp: true
-- name: 🇺🇸US_453|660KB/s|R002-260618 [6fc9be775683]
-  port: 443
-  server: 198.44.135.27
+- name: ❓Other_9|86KB/s|P002-260618 [7feeec8f30cf]
+  password: None
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_72|280KB/s|P002-260618 [2066bdd63838]
+  password: None
+  port: 9002
+  server: 138.199.35.199
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- password: None
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  name: US - zhuhai.uk 02 [7afc7ee5a861a2ed]
+- name: 🇺🇸US_15|435KB/s [bdd89167a37f]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
+  type: wireguard
+  server: 162.159.192.2
+  port: 500
+  private-key: +AYnqJYinZIJ6yZwIjmirctmPqzfctf6H2fTqywa/XM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 39
+  - 4
+  - 107
+  mtu: 1280
+- name: 🇺🇸US_51|254KB/s|R002-260618 [82a1098fb882]
+  port: 9002
+  server: 138.199.35.215
   skip-cert-verify: true
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-- name: 美国 (33)
-  type: ss
-  server: 37.19.198.160
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 美国 (32)
-  type: ss
-  server: 37.19.198.243
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇺🇸US_69|1.1MB/s|A004-260618 [ab352702b08b]
-  cipher: aes-128-gcm
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.243
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇩🇪DE_3|3.2MB/s
+- name: 🇺🇸US_7|3.1MB/s
   password: 'null'
-  port: 443
-  server: 172.64.69.89
+  port: 9002
+  server: 138.199.35.220
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- cipher: aes-256-gcm
-  name: shadowsocks-2049963432
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  type: ss
-  udp: true
-- name: 美国 (31)
-  type: ss
-  server: 37.19.198.244
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8]
-  port: 443
-  server: 172.64.68.89
+- name: ❓Other_43|231KB/s|P002-260618 [8d81cfcb4761]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.218
   skip-cert-verify: true
-  sni: 172.64.68.89
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: 🇺🇸US_59|633KB/s|P002-260618 [0002809537c4]
+  password: None
+  port: 9002
+  server: 138.199.35.218
+  skip-cert-verify: true
   sub_tag: P002-260618
   tls: true
   type: http
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2049999479
-  password: itzvpn@321
-  port: 8388
-  server: 200.102.179.179
+- name: 🇺🇸[www.v2nodes.com] ss-US-1616...
   type: ss
-  udp: true
-- name: 🇺🇸US_62|261KB/s|M003-260806 [d6871fba2038]
+  server: 23.150.152.38
+  port: 19999
   cipher: aes-256-gcm
-  password: itzvpn@321
-  port: 8388
-  server: 200.102.179.179
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_49|423KB/s|A004-260618 [263395b13258]
-  cipher: aes-128-gcm
-  password: shadowsocks
-  port: 443
-  server: 37.19.198.244
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- type: ss
-  name: 美国 (38)
-  server: 108.181.133.138
-  port: 443
-  password: H12pAAJYL
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_10|456KB/s|R002-260618 [1fd0f978ab09]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.197
   skip-cert-verify: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  skip-cert-verify: false
+  tls: false
+  type: wireguard
+  name: 🇨🇳CN_1|1.9MB/s [c5b9937cebcf7c36]
+- name: 🇺🇸US_83|229KB/s|R002-260618 [7999de0c275c]
+  password: None
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: ❓Other_2|1.2MB/s [423ca150cdc82b3c]
+  type: wireguard
+  server: 162.159.192.5
+  port: 4500
+  private-key: QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 111
+  - 85
+  - 82
+  mtu: 1280
+- name: ❓Other_5|244KB/s|P002-260618 [2df51a0db43f]
+  password: None
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  persistent-keepalive: '5'
+  port: 4500
+  private-key: QB+xyMCK7DvH59ditStC1knU3bhSVJfbzpgvbSj/plI=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 111
+  - 85
+  - 82
+  server: 162.159.192.5
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+  name: ❓Other_2|1.2MB/s [423ca150cdc82b3c]-2
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  persistent-keepalive: '5'
+  port: 500
+  private-key: KAVFtrqtH6RDA0JBlZ4rISv5rDMaywO1btSJIxi+vn8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 61
+  - 7
+  - 252
+  server: 162.159.192.7
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+  name: 🇨🇳CN_2|2.1MB/s [4d77258b6edaff6d]
+- name: 🇨🇳CN_2|2.1MB/s [4d77258b6edaff6d]-2
+  type: wireguard
+  server: 162.159.192.7
+  port: 500
+  private-key: KAVFtrqtH6RDA0JBlZ4rISv5rDMaywO1btSJIxi+vn8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 61
+  - 7
+  - 252
+  mtu: 1280
+- name: 🇺🇸US_9|3.3MB/s
+  port: 9002
+  server: 138.199.35.212
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- type: ss
-  name: 美国 (32)-2
-  server: 37.19.198.243
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: socks5-198.199.86.11
-  type: socks5
-  server: 198.199.86.11
-  port: 1080
-  udp: true
-- name: 🇺🇸US_490|1.8MB/s|M003-260806 [d7cc2a8da257]
-  cipher: chacha20-ietf-poly1305
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_566|1.3MB/s|M003-260806 [de485680bb03]
-  cipher: chacha20-ietf-poly1305
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- type: ss
-  name: 美国 (33)-2
-  server: 37.19.198.160
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- type: ss
-  name: 美国 (31)-2
-  server: 37.19.198.244
-  port: 443
-  password: shadowsocks
-  cipher: aes-128-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1875023024
+  x-toolall-mihomo: true
+- name: 🇺🇸US_47|113KB/s|M003-260806 [37b95c07165e]
+  cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 193.151.163.18
+  server: 23.150.152.38
+  sub_tag: M003-260806
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1953255566
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  type: ss
+- name: ❓Other_67|276KB/s|R002-260618 [598978da4bbc]
+  port: 9002
+  server: 138.199.35.211
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
-- name: 🇩🇪DE_2|1.8MB/s
-  password: 'null'
-  port: 443
-  server: 172.64.68.89
+- password: 'null'
+  port: 9002
+  server: 138.199.35.210
   skip-cert-verify: true
   tls: true
   type: http
   username: 'null'
-- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
+  name: US - zhuhai.uk 05 [a7f81e71036415ad]
+- name: ❓Other_8|226KB/s [b6424e86ed03]
+  password: ''
+  port: 9002
+  server: 138.199.35.219
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  servername: guanwang.awsno.com
+- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩-2
   type: wireguard
   server: 162.159.192.3
   port: 500
@@ -199,79 +307,56 @@ proxies:
   - 74
   - 19
   mtu: 1280
-- type: ss
-  name: 美国 (37)
-  server: 38.99.82.34
-  port: 443
-  password: TyWIy6paiFUX
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
+- name: 🇺🇸US_6|2.2MB/s
+  port: 9443
+  server: 38.95.111.226
   skip-cert-verify: true
-- name: ❓Other_114|66KB/s|S004-260618 [a2b50afe2a9e]
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  sub_tag: S004-260618
-  type: ss
+  tls: true
+  type: http
   udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1870576149
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.79.198
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1827147088
-  password: lGqs95QkFHo2NV
-  port: 5498
-  server: 15.204.246.111
-  type: ss
-  udp: true
-- name: 🇺🇸US_48|1.7MB/s|A004-260618 [1feecb3b9b0d]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.79.198
-  sub_tag: A004-260618
-  type: ss
+  x-toolall-mihomo: true
+- name: 🇺🇸US_9|219KB/s|R002-260618 [5bfea617b8dd]
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - shadowsocks-1875022945
-  - 🇺🇸US_50|1.4MB/s|A004-260618 [16f4c5e97fb4]
-  - 🇺🇸US_453|660KB/s|R002-260618 [6fc9be775683]
-  - 美国 (33)
-  - 美国 (32)
-  - 🇺🇸US_69|1.1MB/s|A004-260618 [ab352702b08b]
-  - 🇩🇪DE_3|3.2MB/s
-  - shadowsocks-2049963432
-  - 美国 (31)
-  - 🇫🇷FR_76|4.7MB/s|P002-260618 [4b14f18b47a8]
-  - shadowsocks-2049999479
-  - 🇺🇸US_62|261KB/s|M003-260806 [d6871fba2038]
-  - 🇺🇸US_49|423KB/s|A004-260618 [263395b13258]
-  - 美国 (38)
-  - US_speednode_0027
-  - 美国 (32)-2
-  - socks5-198.199.86.11
-  - 🇺🇸US_490|1.8MB/s|M003-260806 [d7cc2a8da257]
-  - 🇺🇸US_566|1.3MB/s|M003-260806 [de485680bb03]
-  - 美国 (33)-2
-  - 美国 (31)-2
-  - shadowsocks-1875023024
-  - shadowsocks-1953255566
-  - 🇩🇪DE_2|1.8MB/s
+  - ❓Other_1|2.8MB/s [dcc2573f92a5d13a]
+  - 🇺🇸US_26|3.0MB/s
+  - 🇺🇸US_43|410KB/s|R002-260618 [2d2bb008072d]
+  - ❓Other_9|86KB/s|P002-260618 [7feeec8f30cf]
+  - 🇺🇸US_72|280KB/s|P002-260618 [2066bdd63838]
+  - US - zhuhai.uk 02 [7afc7ee5a861a2ed]
+  - 🇺🇸US_15|435KB/s [bdd89167a37f]
   - برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
-  - 美国 (37)
-  - ❓Other_114|66KB/s|S004-260618 [a2b50afe2a9e]
-  - shadowsocks-1870576149
-  - shadowsocks-1827147088
-  - 🇺🇸US_48|1.7MB/s|A004-260618 [1feecb3b9b0d]
+  - 🇺🇸US_51|254KB/s|R002-260618 [82a1098fb882]
+  - 🇺🇸US_7|3.1MB/s
+  - ❓Other_43|231KB/s|P002-260618 [8d81cfcb4761]
+  - 🇺🇸US_59|633KB/s|P002-260618 [0002809537c4]
+  - 🇺🇸[www.v2nodes.com] ss-US-1616...
+  - 🇺🇸US_10|456KB/s|R002-260618 [1fd0f978ab09]
+  - 🇨🇳CN_1|1.9MB/s [c5b9937cebcf7c36]
+  - 🇺🇸US_83|229KB/s|R002-260618 [7999de0c275c]
+  - ❓Other_2|1.2MB/s [423ca150cdc82b3c]
+  - ❓Other_5|244KB/s|P002-260618 [2df51a0db43f]
+  - ❓Other_2|1.2MB/s [423ca150cdc82b3c]-2
+  - 🇨🇳CN_2|2.1MB/s [4d77258b6edaff6d]
+  - 🇨🇳CN_2|2.1MB/s [4d77258b6edaff6d]-2
+  - 🇺🇸US_9|3.3MB/s
+  - 🇺🇸US_47|113KB/s|M003-260806 [37b95c07165e]
+  - ❓Other_67|276KB/s|R002-260618 [598978da4bbc]
+  - US - zhuhai.uk 05 [a7f81e71036415ad]
+  - ❓Other_8|226KB/s [b6424e86ed03]
+  - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  - برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩-2
+  - 🇺🇸US_6|2.2MB/s
+  - 🇺🇸US_9|219KB/s|R002-260618 [5bfea617b8dd]
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
