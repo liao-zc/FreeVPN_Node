@@ -4,294 +4,371 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- cipher: aes-256-gcm
-  name: shadowsocks-1875023016
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.230.230.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1957196934
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.140
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1875022945
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.51.18
-  type: ss
-  udp: true
-- name: ❓Other_5|238KB/s [567047a42e5b]
-  password: ''
-  port: 9443
-  server: 152.233.50.145
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2072360305
-  password: H12pAAJYL
-  port: 443
-  server: 108.181.133.138
-  type: ss
-  udp: true
-- name: 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77]
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  port: 8388
-  server: 135.148.42.13
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_18|116KB/s|A004-260618 [865c2dc64a83]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.107.226.140
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2049963432
-  password: itzvpn@321
-  port: 8388
-  server: 40.160.86.43
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2049963430
-  password: itzvpn@321
-  port: 8388
-  server: 135.148.42.13
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1953255566
-  password: DZRy4Q3QH0jUGfKFl2jDCZ
-  port: 28960
-  server: 138.197.89.234
-  type: ss
-  udp: true
 - ip: 172.16.0.2/32
   keepalive: '5'
   mtu: 1280
-  name: 🇨🇳CN_2|1.6MB/s
   persistent-keepalive: '5'
-  port: 4500
-  private-key: QN9e//MZcXBdaz7vDo7hX6tY5xh2yFzlActftLGlA10=
+  port: 2408
+  private-key: oDBa7PDoBqN5gYRO5pL59noH6dQpXt40AETlDNlNtl8=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   reserved:
-  - 255
-  - 89
-  - 117
-  server: 162.159.192.1
+  - 121
+  - 1
+  - 112
+  server: 162.159.192.2
   type: wireguard
   udp: true
   wnoise: quic
   wnoisecount: '5'
   wnoisedelay: '5'
   wpayloadsize: 40-90
-- cipher: rc4-md5
-  name: shadowsocks-1870576149
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 98.98.79.198
-  type: ss
-  udp: true
-- name: CA
-  type: ss
-  server: 54.39.96.233
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: gpw3chbi1bquce0s
-- ip: 172.16.0.2/32
-  keepalive: '5'
-  mtu: 1280
-  name: 🇨🇳CN_1|2.5MB/s
-  persistent-keepalive: '5'
-  port: 987
-  presharedkey: ''
-  private-key: GJTd46xB/fjfi6vyJmpxUiNrNdjZTW0Qhi7b0PkER1Y=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 175
-  - 93
-  - 41
-  server: 188.114.97.6
+  name: 🇨🇳CN_4|2.1MB/s [3dfd3922efc41c9f]
+- name: 🇨🇳CN_4|2.1MB/s [3dfd3922efc41c9f]-2
   type: wireguard
-  udp: true
-  wnoise: quic
-  wnoisecount: '15'
-  wnoisedelay: 1-2
-  wpayloadsize: 5-10
-- name: 🇺🇸US_5|215KB/s|M003-260806 [0c4b7a94cbdd]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.39
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1827147505
-  password: kDWvXYZoTBcGkC4
-  port: 8881
-  server: 15.204.246.108
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2072374957
-  password: TyWIy6paiFUX
-  port: 443
-  server: 38.99.82.34
-  type: ss
-  udp: true
-- name: 🇨🇳CN_2|1.6MB/s-2
-  type: wireguard
-  server: 162.159.192.1
-  port: 4500
-  private-key: QN9e//MZcXBdaz7vDo7hX6tY5xh2yFzlActftLGlA10=
+  server: 162.159.192.2
+  port: 2408
+  private-key: oDBa7PDoBqN5gYRO5pL59noH6dQpXt40AETlDNlNtl8=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   ip: 172.16.0.2/32
   udp: true
   reserved:
-  - 255
-  - 89
-  - 117
+  - 121
+  - 1
+  - 112
+  mtu: 1280
+- name: ❓Other_3|2.2MB/s [89269e3da95c6123]
+  type: wireguard
+  server: 162.159.192.5
+  port: 500
+  private-key: SLQM1iGPVovYSVkSPiyHJo7for5BfVoXBdhB+mPFxUE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 220
+  - 50
+  - 126
+  mtu: 1280
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-1853475224
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2087604927
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  skip-cert-verify: false
+  tls: false
+  type: wireguard
+  name: 🇨🇳CN_1|1.4MB/s [c5b9937cebcf7c36]
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-1853341339
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  port: 4198
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.200
+  type: wireguard
+  udp: true
+  name: 🇨🇳CN_2|1.3MB/s [84bd2a6d4e963893]
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  port: 955
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.100
+  type: wireguard
+  udp: true
+  name: 🇨🇳CN_3|1.5MB/s [86a34bc6bc368888]
+- name: 🇨🇳CN_2|1.3MB/s [84bd2a6d4e963893]-2
+  type: wireguard
+  server: 8.6.112.200
+  port: 4198
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 0
+  - 0
+  - 0
   mtu: 1280
 - cipher: aes-256-gcm
-  name: 🇺🇸US_3|152KB/s|M003-260806
+  name: shadowsocks-1959047522
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.64.138.135
-  sub_tag: M003-260806
+  server: 38.143.66.146
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: ❓Other_6|272KB/s|M003-260806
-  password: PmCqK98WqhSC
+- cipher: rc4-md5
+  name: shadowsocks-1827963904
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.43.159
+  type: ss
+  udp: true
+- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
+  type: wireguard
+  server: 162.159.192.2
+  port: 500
+  private-key: +AYnqJYinZIJ6yZwIjmirctmPqzfctf6H2fTqywa/XM=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 39
+  - 4
+  - 107
+  mtu: 1280
+- name: 🇩🇪DE_3|3.6MB/s
   port: 443
-  server: 134.195.198.163
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959112349
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.134
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959048538
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.40.57.138
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2049963431
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959020487
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.72
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2059002721
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959019486
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.135
-  type: ss
-  udp: true
-- name: 🇨🇦CA_3|278KB/s|B007-260618 [901ef66a7fa3]
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- name: US_speednode_0027
-  port: 443
-  server: 172.64.69.89
+  server: 172.64.68.89
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1827146718
-  password: FoOiGlkAA9yPEGP
-  port: 7307
-  server: 15.204.246.132
-  type: ss
-  udp: true
-- name: 🇨🇳CN_1|2.5MB/s-2
+- name: ❓Other_1|1.7MB/s [2178d211d17f1cd8]
   type: wireguard
-  server: 188.114.97.6
-  port: 987
-  private-key: GJTd46xB/fjfi6vyJmpxUiNrNdjZTW0Qhi7b0PkER1Y=
+  server: 8.6.112.23
+  port: 928
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   ip: 172.16.0.2/32
   udp: true
   reserved:
-  - 175
-  - 93
-  - 41
+  - 0
+  - 0
+  - 0
   mtu: 1280
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  persistent-keepalive: '5'
+  port: 500
+  private-key: SLQM1iGPVovYSVkSPiyHJo7for5BfVoXBdhB+mPFxUE=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 220
+  - 50
+  - 126
+  server: 162.159.192.5
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+  name: ❓Other_3|2.2MB/s [89269e3da95c6123]-2
+- name: us|2abc|puddincat07@Telegram
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  type: socks5
+  username: test123
+- cipher: aes-256-gcm
+  name: shadowsocks-1959021485
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- ip: 172.16.0.2/32
+  keepalive: '5'
+  mtu: 1280
+  persistent-keepalive: '5'
+  port: 2408
+  private-key: QA9tXp3mpp1GVAmE1wF/KAI4vT/pj6QaLaY4Lt1sXV0=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 149
+  - 115
+  - 173
+  server: 162.159.192.5
+  type: wireguard
+  udp: true
+  wnoise: quic
+  wnoisecount: '5'
+  wnoisedelay: '5'
+  wpayloadsize: 40-90
+  name: 🇨🇳CN_5|1.3MB/s [adff8f5a10cf93c4]
+- name: ❓Other_2|1.7MB/s [4d77258b6edaff6d]
+  type: wireguard
+  server: 162.159.192.7
+  port: 500
+  private-key: KAVFtrqtH6RDA0JBlZ4rISv5rDMaywO1btSJIxi+vn8=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 61
+  - 7
+  - 252
+  mtu: 1280
+- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩-2
+  type: wireguard
+  server: 162.159.192.3
+  port: 500
+  private-key: 2D+QMolgGWVRVGdJJvsQ4VBDCcZTym0c1sFN00PeMUs=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2/32
+  udp: true
+  reserved:
+  - 213
+  - 74
+  - 19
+  mtu: 1280
+- cipher: rc4-md5
+  name: shadowsocks-1827969041
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 23.251.121.242
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1827963705
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.155.57.11
+  type: ss
+  udp: true
+- name: hysteria2-2050868631
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  port: 36712
+  server: 38.76.150.108
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+- cipher: rc4-md5
+  name: shadowsocks-1827963676
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 107.155.57.51
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1870576345
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 79.110.54.250
+  type: ss
+  udp: true
+- name: 🇺🇸US_9|89KB/s|M003-260806 [2d3c6b97d127]
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 79.110.53.169
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2074020386
+  password: G5p6ww4o67HB
+  port: 443
+  server: 108.181.9.202
+  type: ss
+  udp: true
+- name: hysteria2-2110318542
+  password: AIcYjw5Oc9Rrrr9SGDUBbBIC
+  port: 36712
+  server: 38.76.150.108
+  skip-cert-verify: true
+  sni: 38.76.150.108"
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: shadowsocks-1958949299
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.152.38
+  type: ss
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - shadowsocks-1875023016
-  - shadowsocks-1957196934
-  - shadowsocks-1875022945
-  - ❓Other_5|238KB/s [567047a42e5b]
-  - shadowsocks-2072360305
-  - 🇺🇸US_14|176KB/s|M003-260806 [b43658395d77]
-  - 🇺🇸US_18|116KB/s|A004-260618 [865c2dc64a83]
-  - shadowsocks-2049963432
-  - shadowsocks-2049963430
-  - shadowsocks-1953255566
-  - 🇨🇳CN_2|1.6MB/s
-  - shadowsocks-1870576149
-  - CA
-  - 🇨🇳CN_1|2.5MB/s
-  - 🇺🇸US_5|215KB/s|M003-260806 [0c4b7a94cbdd]
-  - shadowsocks-1827147505
-  - shadowsocks-2072374957
-  - 🇨🇳CN_2|1.6MB/s-2
-  - 🇺🇸US_3|152KB/s|M003-260806
-  - ❓Other_6|272KB/s|M003-260806
-  - shadowsocks-1959112349
-  - shadowsocks-1959048538
-  - shadowsocks-2049963431
-  - shadowsocks-1959020487
-  - shadowsocks-2059002721
-  - shadowsocks-1959019486
-  - 🇨🇦CA_3|278KB/s|B007-260618 [901ef66a7fa3]
-  - US_speednode_0027
-  - shadowsocks-1827146718
-  - 🇨🇳CN_1|2.5MB/s-2
+  - 🇨🇳CN_4|2.1MB/s [3dfd3922efc41c9f]
+  - 🇨🇳CN_4|2.1MB/s [3dfd3922efc41c9f]-2
+  - ❓Other_3|2.2MB/s [89269e3da95c6123]
+  - vless-1853475224
+  - vless-2087604927
+  - 🇨🇳CN_1|1.4MB/s [c5b9937cebcf7c36]
+  - vless-1853341339
+  - 🇨🇳CN_2|1.3MB/s [84bd2a6d4e963893]
+  - 🇨🇳CN_3|1.5MB/s [86a34bc6bc368888]
+  - 🇨🇳CN_2|1.3MB/s [84bd2a6d4e963893]-2
+  - shadowsocks-1959047522
+  - shadowsocks-1827963904
+  - برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
+  - 🇩🇪DE_3|3.6MB/s
+  - ❓Other_1|1.7MB/s [2178d211d17f1cd8]
+  - ❓Other_3|2.2MB/s [89269e3da95c6123]-2
+  - us|2abc|puddincat07@Telegram
+  - shadowsocks-1959021485
+  - 🇨🇳CN_5|1.3MB/s [adff8f5a10cf93c4]
+  - ❓Other_2|1.7MB/s [4d77258b6edaff6d]
+  - برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩-2
+  - shadowsocks-1827969041
+  - shadowsocks-1827963705
+  - hysteria2-2050868631
+  - shadowsocks-1827963676
+  - shadowsocks-1870576345
+  - 🇺🇸US_9|89KB/s|M003-260806 [2d3c6b97d127]
+  - shadowsocks-2074020386
+  - hysteria2-2110318542
+  - shadowsocks-1958949299
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
