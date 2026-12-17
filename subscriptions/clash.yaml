@@ -4,19 +4,49 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 🇺🇸US_13|561KB/s|A001-260618 [4fb7134182f9]
+- cipher: aes-256-gcm
+  name: shadowsocks-2169787318
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.208.51.18
+  type: ss
+  udp: true
+- type: ss
+  name: 🇺🇸_美国 (11)
+  server: 45.86.50.9
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (10)
+  server: 45.86.50.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸_美国 (11)-2
+  type: ss
+  server: 45.86.50.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸_美国 (10)-2
+  type: ss
+  server: 45.86.50.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_7|126KB/s|B007-260618 [a2a0a2fb9919]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 137.184.89.151
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959021485
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 137.184.89.151
+  server: 38.143.66.146
+  sub_tag: B007-260618
   type: ss
   udp: true
 - name: 🇨🇳CN_1|1.3MB/s
@@ -32,10 +62,155 @@ proxies:
   - 0
   - 0
   mtu: 1280
-- name: socks5-138.68.60.8
-  type: socks5
-  server: 138.68.60.8
-  port: 1080
+- type: ss
+  name: 🇺🇸_美国 (9)
+  server: 38.143.66.204
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸_美国 (42)
+  type: ss
+  server: 15.204.106.165
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇺🇸_美国 (44)
+  server: 15.204.106.185
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸_美国 (9)-2
+  type: ss
+  server: 38.143.66.204
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_211|378KB/s|M003-260806 [bc724f43fdee]
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.43.159
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-1959047522
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.143.66.146
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1827963904
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.199.43.159
+  type: ss
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: 🇨🇳CN_1|1.3MB/s-2
+  port: 4198
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.200
+  type: wireguard
+  udp: true
+- type: ss
+  name: 🇺🇸_美国 (71)
+  server: 76.9.109.63
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (110)
+  server: 139.64.165.22
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: ss
+  name: 🇺🇸_美国 (40)
+  server: 31.59.70.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: 🇺🇸US_13|561KB/s|A001-260618 [4fb7134182f9]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: 🇺🇸_美国 (74)
+  type: ss
+  server: 139.64.164.78
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: ss
+  name: 🇺🇸_美国 (70)
+  server: 76.9.109.18
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- cipher: aes-256-gcm
+  name: shadowsocks-1959021485
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2171906718
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 66.163.114.236
+  type: ss
+  udp: true
+- cipher: aes-256-cfb
+  name: shadowsocks-2169453939
+  password: amazonskr05
+  port: 443
+  server: 47.77.192.143
+  type: ss
+  udp: true
+- name: US
+  type: ss
+  server: 79.110.53.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-cfb
+  name: shadowsocks-2160351806
+  password: amazonskr05
+  port: 443
+  server: 47.251.252.188
+  type: ss
   udp: true
 - cipher: rc4-md5
   name: shadowsocks-1827963705
@@ -44,228 +219,58 @@ proxies:
   server: 107.155.57.11
   type: ss
   udp: true
-- name: برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
-  type: wireguard
-  server: 162.159.192.2
-  port: 500
-  private-key: +AYnqJYinZIJ6yZwIjmirctmPqzfctf6H2fTqywa/XM=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  ip: 172.16.0.2/32
-  udp: true
-  reserved:
-  - 39
-  - 4
-  - 107
-  mtu: 1280
-- name: ❓Other_15|390KB/s|M003-260806 [6364b2c615d5]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 23.251.121.242
-  sub_tag: M003-260806
+- name: US-2
   type: ss
-  udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1827969041
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 23.251.121.242
-  type: ss
-  udp: true
-- name: 🇺🇸US_147|108KB/s|M003-260806 [112d3ee5d9f2]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.155.57.51
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_23|384KB/s|M003-260806 [c5a271f33ae8]
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.155.57.11
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: shadowsocks-1827963676
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 107.155.57.51
-  type: ss
-  udp: true
-- name: '🇺🇸 美国 | USA #34'
-  type: ss
-  server: 45.86.49.9
+  server: 82.102.31.178
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪DE_2|1.5MB/s
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  tls: true
-  type: http
-- type: ss
-  name: 🇺🇸_美国 (13)
-  server: 176.116.34.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸_美国 (14)
+- name: US-3
   type: ss
-  server: 176.126.192.18
+  server: 76.9.109.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US
+- name: US-4
   type: ss
-  server: 45.43.206.162
+  server: 139.64.165.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇺🇸_美国 (43)
-  server: 176.126.194.27
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: 🇺🇸_美国 (27)
-  server: 167.88.61.119
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸 US美国(mibei77.com 米贝节点分享)
-  type: ss
-  server: 167.88.61.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸_美国 (40)
-  type: ss
-  server: 31.59.70.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇺🇸_美国 (38)
-  server: 158.173.4.209
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- cipher: aes-256-gcm
-  name: shadowsocks-2170321882
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.34.18
-  type: ss
-  udp: true
-- name: '🇬🇧 英国 | GBR #5'
-  type: ss
-  server: 176.126.194.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- type: ss
-  name: 🇺🇸_美国 (41)
-  server: 167.88.61.6
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸_美国 (41)-2
-  type: ss
-  server: 167.88.61.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸 US美国(mibei77.com 米贝节点分享)-2
-  type: ss
-  server: 82.102.30.34
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- cipher: aes-256-gcm
-  name: shadowsocks-1958949299
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  type: ss
-  udp: true
-- name: 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
-  password: ''
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  username: ''
-  udp: true
-- name: 🇺🇸_美国 (13)-2
-  type: ss
-  server: 176.116.34.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_151|595KB/s|A001-260618 [05ef1e5d68b1]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.150.152.38
-  sub_tag: A001-260618
-  type: ss
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸US_13|561KB/s|A001-260618 [4fb7134182f9]
-  - shadowsocks-1959021485
+  - shadowsocks-2169787318
+  - 🇺🇸_美国 (11)
+  - 🇺🇸_美国 (10)
+  - 🇺🇸_美国 (11)-2
+  - 🇺🇸_美国 (10)-2
+  - 🇺🇸US_7|126KB/s|B007-260618 [a2a0a2fb9919]
   - 🇨🇳CN_1|1.3MB/s
-  - socks5-138.68.60.8
-  - shadowsocks-1827963705
-  - برای اتصال دائمی جوین شو🔐 TelegramID ⌲Express_freevpn 🪩
-  - ❓Other_15|390KB/s|M003-260806 [6364b2c615d5]
-  - shadowsocks-1827969041
-  - 🇺🇸US_147|108KB/s|M003-260806 [112d3ee5d9f2]
-  - 🇺🇸US_23|384KB/s|M003-260806 [c5a271f33ae8]
-  - shadowsocks-1827963676
-  - '🇺🇸 美国 | USA #34'
-  - 🇩🇪DE_2|1.5MB/s
-  - 🇺🇸_美国 (13)
-  - 🇺🇸_美国 (14)
-  - US
-  - 🇺🇸_美国 (43)
-  - 🇺🇸_美国 (27)
-  - 🇺🇸 US美国(mibei77.com 米贝节点分享)
+  - 🇺🇸_美国 (9)
+  - 🇺🇸_美国 (42)
+  - 🇺🇸_美国 (44)
+  - 🇺🇸_美国 (9)-2
+  - 🇺🇸US_211|378KB/s|M003-260806 [bc724f43fdee]
+  - shadowsocks-1959047522
+  - shadowsocks-1827963904
+  - 🇨🇳CN_1|1.3MB/s-2
+  - 🇺🇸_美国 (71)
+  - 🇺🇸_美国 (110)
   - 🇺🇸_美国 (40)
-  - 🇺🇸_美国 (38)
-  - shadowsocks-2170321882
-  - '🇬🇧 英国 | GBR #5'
-  - 🇺🇸_美国 (41)
-  - 🇺🇸_美国 (41)-2
-  - 🇺🇸 US美国(mibei77.com 米贝节点分享)-2
-  - shadowsocks-1958949299
-  - 🇫🇷FR_50|227KB/s|K001-260618 [002f760ee26f]
-  - 🇺🇸_美国 (13)-2
-  - 🇺🇸US_151|595KB/s|A001-260618 [05ef1e5d68b1]
+  - 🇺🇸US_13|561KB/s|A001-260618 [4fb7134182f9]
+  - 🇺🇸_美国 (74)
+  - 🇺🇸_美国 (70)
+  - shadowsocks-1959021485
+  - shadowsocks-2171906718
+  - shadowsocks-2169453939
+  - US
+  - shadowsocks-2160351806
+  - shadowsocks-1827963705
+  - US-2
+  - US-3
+  - US-4
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
