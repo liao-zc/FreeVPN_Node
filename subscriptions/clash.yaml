@@ -5,99 +5,24 @@ mode: rule
 log-level: warning
 proxies:
 - name: 🇺🇸US_1040|2.1MB/s|A004-260618 [d078f1cde3c5]
-  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 173.232.182.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]
-  type: ss
-  server: 173.232.182.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_513|2.0MB/s|A004-260618 [5d39acbab5ea]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.90
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: US
+- name: 🇺🇸US_543|1.9MB/s|A004-260618 [db02a31751d4]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.7
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_1998|1.8MB/s|B007-260618 [ee160b718d27]
   type: ss
   server: 173.232.182.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_450|2.0MB/s|A001-260618 [34dbdd13d873]
-  type: ss
-  server: 167.88.62.68
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_669|1.9MB/s|F003-260618 [f7fd68a5aa06]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.117
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_669|1.9MB/s|F003-260618 [f7fd68a5aa06]-2
-  type: ss
-  server: 173.232.182.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_464|2.0MB/s|A004-260618 [90d3949a12a2]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.29
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_689|2.0MB/s|F003-260618 [654918dd73cb]
-  type: ss
-  server: 38.68.134.131
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_497|2.0MB/s|A004-260618 [9da43d48a662]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.239
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (14)_2
-  server: 173.232.182.9
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸US_450|2.0MB/s|A001-260618 [34dbdd13d873]-2
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.68
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_690|2.0MB/s|F003-260618 [344ba7111563]
-  type: ss
-  server: 173.232.182.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_441|1.4MB/s|A001-260618 [56e50a6c279c]
-  type: ss
-  server: 38.68.134.94
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -109,78 +34,23 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_492|1.7MB/s|A004-260618 [bd813453c2ed]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.65
-  sub_tag: A004-260618
-  type: ss
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  delay: 704
+  h2-opts: {}
+  http-opts: {}
+  name: 🇺🇸US_1589|1.7MB/s|G001-260618
+  network: tcp
+  port: 11371
+  server: 173.232.182.132
+  skip-cert-verify: true
+  sub_tag: G001-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   udp: true
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (153)
-  server: 38.68.134.131
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸US_601|1.8MB/s|A004-260618 [e8528e7105bc]
-  type: ss
-  server: 167.88.62.4
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_688|1.9MB/s|F003-260618 [49c2e1c1b912]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.62.39
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (36)_2
-  server: 167.88.62.4
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (141)
-  server: 38.68.134.239
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸US_1040|2.1MB/s|A004-260618 [d078f1cde3c5]-2
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.54
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_513|2.0MB/s|A004-260618 [5d39acbab5ea]-2
-  type: ss
-  server: 173.232.182.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_1046|2.3MB/s|A004-260618 [18c2446e8252]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.182.162
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]-2
+- name: 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -188,26 +58,104 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_691|1.6MB/s|F003-260618 [df5f0aed6e4b]
-  type: ss
-  server: 167.88.62.120
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_689|2.0MB/s|F003-260618 [654918dd73cb]-2
+- name: 🇺🇸US_441|1.4MB/s|A001-260618 [56e50a6c279c]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.68.134.131
-  sub_tag: F003-260618
+  server: 38.68.134.94
+  sub_tag: A001-260618
   type: ss
   udp: true
-- name: 🇺🇸US_1492|1.9MB/s|A004-260618 [09ca51f29408]
+- name: 🇺🇸US_1040|2.1MB/s|A004-260618 [d078f1cde3c5]-2
+  type: ss
+  server: 173.232.182.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909826
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909848
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.68.134.239
+  type: ss
+  udp: true
+- name: 🇺🇸US_464|2.0MB/s|A004-260618 [90d3949a12a2]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.68.134.29
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: UN【高速节点：https://vip.a3f.xyz】67 [b737697785b88d44]
+- type: vmess
+  name: US美国(mibei77.com 米贝节点分享) (53)
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸US_601|1.8MB/s|A004-260618 [e8528e7105bc]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.4
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2171698322
+  network: tcp
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸US_1315|1.8MB/s|C001-260618 [55d79c31464b]
+  alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.132
+  skip-cert-verify: true
+  sub_tag: C001-260618
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  udp: true
+  network: tcp
+  servername: xmfhlpy.com
+- name: 🇺🇸US_593|1.8MB/s|A004-260618 [3d4180f81034]
   alterId: 0
   cipher: auto
   network: raw
-  port: 1270
-  server: 173.232.182.161
+  port: 11371
+  server: 173.232.182.123
   skip-cert-verify: false
   sub_tag: A004-260618
   tls: true
@@ -217,55 +165,176 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- type: ss
-  name: US美国(mibei77.com 米贝节点分享) (150)
-  server: 173.232.182.90
-  port: 19999
+- cipher: aes-256-gcm
+  name: shadowsocks-2172650389
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
-- name: 🇺🇸US_688|1.9MB/s|F003-260618 [49c2e1c1b912]-2
+  port: 19999
+  server: 38.68.134.94
   type: ss
-  server: 167.88.62.39
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.79
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: UN【高速节点：https://vip.a3f.xyz】277 [1f3366d00fed62af]
+- alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 173.232.182.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: 美国 379 [cb273d7130dee100]
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909883
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.68.134.65
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_1347|1.6MB/s|A004-260618
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 173.232.182.34
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+  packet-encoding: xudp
+  servername: cloudflare.com
+- name: 🇺🇸US_502|1.7MB/s|A004-260618 [30885d43d5a8]
+  alterId: 0
+  cipher: auto
+  network: tcp
+  port: 11371
+  server: 173.232.182.123
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+  packet-encoding: xudp
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2174437901
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.62.68
+  type: ss
+  udp: true
+- name: 🇺🇸US_1046|2.3MB/s|A004-260618 [18c2446e8252]
+  type: ss
+  server: 173.232.182.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- type: vmess
+  name: US美国(mibei77.com 米贝节点分享) (106)
+  server: 173.232.182.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  port: 11371
+  server: 173.232.182.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  name: UN【高速节点：https://vip.a3f.xyz】71 [5cf83b61c8e4d352]
+- name: 🇺🇸US_497|2.0MB/s|A004-260618 [9da43d48a662]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.68.134.239
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: US美国(mibei77.com 米贝节点分享) (53)-2
+  type: vmess
+  server: 173.232.182.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: tcp
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2172268276
+  network: tcp
+  port: 11371
+  server: 173.232.182.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
   - 🇺🇸US_1040|2.1MB/s|A004-260618 [d078f1cde3c5]
-  - 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]
-  - 🇺🇸US_513|2.0MB/s|A004-260618 [5d39acbab5ea]
-  - US
-  - 🇺🇸US_450|2.0MB/s|A001-260618 [34dbdd13d873]
-  - 🇺🇸US_669|1.9MB/s|F003-260618 [f7fd68a5aa06]
-  - 🇺🇸US_669|1.9MB/s|F003-260618 [f7fd68a5aa06]-2
-  - 🇺🇸US_464|2.0MB/s|A004-260618 [90d3949a12a2]
-  - 🇺🇸US_689|2.0MB/s|F003-260618 [654918dd73cb]
-  - 🇺🇸US_497|2.0MB/s|A004-260618 [9da43d48a662]
-  - US美国(mibei77.com 米贝节点分享) (14)_2
-  - 🇺🇸US_450|2.0MB/s|A001-260618 [34dbdd13d873]-2
-  - 🇺🇸US_690|2.0MB/s|F003-260618 [344ba7111563]
-  - 🇺🇸US_441|1.4MB/s|A001-260618 [56e50a6c279c]
+  - 🇺🇸US_543|1.9MB/s|A004-260618 [db02a31751d4]
+  - 🇺🇸US_1998|1.8MB/s|B007-260618 [ee160b718d27]
   - 🇺🇸US_582|2.1MB/s|A004-260618 [c5b00ef992c9]
-  - 🇺🇸US_492|1.7MB/s|A004-260618 [bd813453c2ed]
-  - US美国(mibei77.com 米贝节点分享) (153)
-  - 🇺🇸US_601|1.8MB/s|A004-260618 [e8528e7105bc]
-  - 🇺🇸US_688|1.9MB/s|F003-260618 [49c2e1c1b912]
-  - US美国(mibei77.com 米贝节点分享) (36)_2
-  - US美国(mibei77.com 米贝节点分享) (141)
+  - 🇺🇸US_1589|1.7MB/s|G001-260618
+  - 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]
+  - 🇺🇸US_441|1.4MB/s|A001-260618 [56e50a6c279c]
   - 🇺🇸US_1040|2.1MB/s|A004-260618 [d078f1cde3c5]-2
-  - 🇺🇸US_513|2.0MB/s|A004-260618 [5d39acbab5ea]-2
+  - shadowsocks-2174909826
+  - shadowsocks-2174909848
+  - 🇺🇸US_464|2.0MB/s|A004-260618 [90d3949a12a2]
+  - UN【高速节点：https://vip.a3f.xyz】67 [b737697785b88d44]
+  - US美国(mibei77.com 米贝节点分享) (53)
+  - 🇺🇸US_601|1.8MB/s|A004-260618 [e8528e7105bc]
+  - vmess-2171698322
+  - 🇺🇸US_1315|1.8MB/s|C001-260618 [55d79c31464b]
+  - 🇺🇸US_593|1.8MB/s|A004-260618 [3d4180f81034]
+  - shadowsocks-2172650389
+  - UN【高速节点：https://vip.a3f.xyz】277 [1f3366d00fed62af]
+  - 美国 379 [cb273d7130dee100]
+  - shadowsocks-2174909883
+  - 🇺🇸US_1347|1.6MB/s|A004-260618
+  - 🇺🇸US_502|1.7MB/s|A004-260618 [30885d43d5a8]
+  - shadowsocks-2174437901
   - 🇺🇸US_1046|2.3MB/s|A004-260618 [18c2446e8252]
-  - 🇺🇸US_1045|2.0MB/s|A004-260618 [c1091b303803]-2
-  - 🇺🇸US_691|1.6MB/s|F003-260618 [df5f0aed6e4b]
-  - 🇺🇸US_689|2.0MB/s|F003-260618 [654918dd73cb]-2
-  - 🇺🇸US_1492|1.9MB/s|A004-260618 [09ca51f29408]
-  - US美国(mibei77.com 米贝节点分享) (150)
-  - 🇺🇸US_688|1.9MB/s|F003-260618 [49c2e1c1b912]-2
+  - US美国(mibei77.com 米贝节点分享) (106)
+  - UN【高速节点：https://vip.a3f.xyz】71 [5cf83b61c8e4d352]
+  - 🇺🇸US_497|2.0MB/s|A004-260618 [9da43d48a662]
+  - US美国(mibei77.com 米贝节点分享) (53)-2
+  - vmess-2172268276
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
