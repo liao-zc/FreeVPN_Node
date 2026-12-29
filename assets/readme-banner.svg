@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">FreeVPN Node</title>
+  <desc id="desc">每日自动更新的免费多协议节点订阅聚合</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c3c"/><stop offset="1" stop-color="#087f8c"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4de2c5"/><stop offset="1" stop-color="#72b7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="100" r="170" fill="#55e0ce" opacity=".08"/>
+  <circle cx="1090" cy="300" r="150" fill="#73b8ff" opacity=".10"/>
+  <g fill="none" stroke="url(#glow)" stroke-width="3" opacity=".82">
+    <path d="M790 84h105l42 42h82M838 169h90l48-48h102M790 250h148l52-52h108"/>
+    <circle cx="790" cy="84" r="8" fill="#4de2c5"/><circle cx="1020" cy="126" r="8" fill="#72b7ff"/>
+    <circle cx="838" cy="169" r="8" fill="#4de2c5"/><circle cx="1076" cy="121" r="8" fill="#72b7ff"/>
+    <circle cx="790" cy="250" r="8" fill="#4de2c5"/><circle cx="1098" cy="198" r="8" fill="#72b7ff"/>
+  </g>
+  <g transform="translate(970 162)" fill="none" stroke="#d8fff7" stroke-width="5" opacity=".9">
+    <path d="M0-45 39-31v34c0 31-20 53-39 64C-19 56-39 34-39 3v-34z"/>
+    <path d="m-18 2 13 13 25-29" stroke="#4de2c5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="76" y="132" fill="#ffffff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="54" font-weight="700">FreeVPN Node</text>
+  <text x="80" y="190" fill="#d1e8f2" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="25">免费节点订阅聚合 · 多协议 · 主备订阅</text>
+  <rect x="80" y="226" width="270" height="48" rx="24" fill="#21b69b"/>
+  <circle cx="106" cy="250" r="7" fill="#dffff8"/>
+  <text x="125" y="258" fill="#ffffff" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="19" font-weight="600">每天自动检查 4 次 · 每 6 小时</text>
+</svg>
