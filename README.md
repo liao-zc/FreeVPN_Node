@@ -44,14 +44,13 @@
 | Clash / Mihomo | YAML | [复制链接](https://raw.githubusercontent.com/liao-zc/FreeVPN_Node/main/subscriptions/clash.yaml) | [备用链接](https://cdn.jsdelivr.net/gh/liao-zc/FreeVPN_Node@main/subscriptions/clash.yaml) |
 | 全量节点 | 多协议 | [复制链接](https://raw.githubusercontent.com/liao-zc/FreeVPN_Node/main/subscriptions/all.txt) | [备用链接](https://cdn.jsdelivr.net/gh/liao-zc/FreeVPN_Node@main/subscriptions/all.txt) |
 
-<p align="center">
-  <img src="qrcodes/main-selected.png" alt="精选订阅二维码" width="220">
-  <img src="qrcodes/backup-selected.png" alt="精选订阅备用二维码" width="220">
-  <img src="qrcodes/main-all.png" alt="全量订阅二维码" width="220">
-  <img src="qrcodes/backup-all.png" alt="全量订阅备用二维码" width="220">
-</p>
-
-<p align="center">精选主订阅　·　精选备用订阅　·　全量主订阅　·　全量备用订阅</p>
+<table align="center"><tr>
+<td align="center"><strong>⭐ 精选订阅 · 主站（Raw）</strong><br><a href="https://raw.githubusercontent.com/liao-zc/FreeVPN_Node/main/subscriptions/selected.txt"><img src="qrcodes/main-selected.png" alt="精选订阅主站二维码" width="220"></a></td>
+<td align="center"><strong>⭐ 精选订阅 · 备用站（CDN）</strong><br><a href="https://cdn.jsdelivr.net/gh/liao-zc/FreeVPN_Node@main/subscriptions/selected.txt"><img src="qrcodes/backup-selected.png" alt="精选订阅备用站二维码" width="220"></a></td>
+</tr><tr>
+<td align="center"><strong>📚 全量订阅 · 主站（Raw）</strong><br><a href="https://raw.githubusercontent.com/liao-zc/FreeVPN_Node/main/subscriptions/all.txt"><img src="qrcodes/main-all.png" alt="全量订阅主站二维码" width="220"></a></td>
+<td align="center"><strong>📚 全量订阅 · 备用站（CDN）</strong><br><a href="https://cdn.jsdelivr.net/gh/liao-zc/FreeVPN_Node@main/subscriptions/all.txt"><img src="qrcodes/backup-all.png" alt="全量订阅备用站二维码" width="220"></a></td>
+</tr></table>
 
 ## 📦 所有订阅格式
 
