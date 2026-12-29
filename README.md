@@ -12,8 +12,8 @@
 ## 🔄 每日自动更新 · 当前订阅更新时间
 
 > ### 🕒 **订阅文件最近更新时间**
-> ## **2026-12-29 04:59:10 北京时间**
-> UTC：2026-12-28 20:59:10 UTC · [查看自动更新记录](https://github.com/liao-zc/FreeVPN_Node/actions/workflows/update.yml)
+> ## **2026-12-29 22:43:13 北京时间**
+> UTC：2026-12-29 14:43:13 UTC  ·  [查看自动更新记录](https://github.com/liao-zc/FreeVPN_Node/actions/workflows/update.yml)
 
 本仓库通过 GitHub Actions **每天自动运行 4 次**，按 UTC 时间 00:00、06:00、12:00、18:00 检查并尝试刷新公开节点订阅。GitHub 调度可能延迟；上面的时间以本仓库最近一次发布的订阅文件为准。
 
@@ -94,7 +94,35 @@
 
 下列订阅来自其他公开项目，更新时间和可用性由来源仓库决定。
 
-本轮没有发现符合更新时间条件的来源订阅。
+- [free-nodes/clashfree](https://github.com/free-nodes/clashfree) · 更新于 2026-12-29 · ⭐ 17977
+  - [订阅文件](https://raw.githubusercontent.com/free-nodes/clashfree/main/sub.yml)
+- [chengaopan/AutoMergePublicNodes](https://github.com/chengaopan/AutoMergePublicNodes) · 更新于 2026-12-29 · ⭐ 8646
+  - [订阅文件](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes.yml)
+  - [订阅文件](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/proxy.yml)
+  - [订阅文件](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CA.yml)
+- [proxifly/free-proxy-list](https://github.com/proxifly/free-proxy-list) · 更新于 2026-12-29 · ⭐ 7284
+  - [订阅文件](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.txt)
+  - [订阅文件](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.json)
+  - [订阅文件](https://raw.githubusercontent.com/proxifly/free-proxy-list/main/proxies/all/data.yaml)
+- [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) · 更新于 2026-12-29 · ⭐ 6960
+  - [订阅文件](https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/yaml/Custom_Clash.yaml)
+  - [订阅文件](https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/yaml/Custom_Clash_GFW.yaml)
+  - [订阅文件](https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/cfg/yaml/Custom_Clash_Full.yaml)
+- [VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy](https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy) · 更新于 2026-12-29 · ⭐ 5975
+  - [订阅文件](https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/v2ray.config.txt)
+  - [订阅文件](https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml)
+- [snakem982/proxypool](https://github.com/snakem982/proxypool) · 更新于 2026-12-29 · ⭐ 2418
+  - [订阅文件](https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml)
+  - [订阅文件](https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt)
+- [cbusifabcap/daily_free_vpn](https://github.com/cbusifabcap/daily_free_vpn) · 更新于 2026-12-29 · ⭐ 565
+  - [订阅文件](https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/URI.yml)
+  - [订阅文件](https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/ClashMeta.yml)
+- [ts-sf/fly](https://github.com/ts-sf/fly) · 更新于 2026-12-29 · ⭐ 727
+  - [订阅文件](https://raw.githubusercontent.com/ts-sf/fly/main/clash)
+  - [订阅文件](https://raw.githubusercontent.com/ts-sf/fly/main/v2)
+- [ermaozi01/free_clash_vpn](https://github.com/ermaozi01/free_clash_vpn) · 更新于 2026-12-29 · ⭐ 874
+  - [订阅文件](https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml)
+  - [订阅文件](https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/v2ray.txt)
 
 ## ⚠️ 使用提示
 
