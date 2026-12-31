@@ -4,216 +4,67 @@ allow-lan: false
 mode: rule
 log-level: warning
 proxies:
-- name: 🇺🇸US_2129|1.4MB/s|M003-260806 [678656ed6c7e]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 44.227.253.200
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/31.0.1650.57 Safari/537.36
-    path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
-  xudp: true
-  packet-encoding: xudp
-  servername: aws99-11a7.ir-learn.com
-- name: 🇺🇸US_2129|1.4MB/s|M003-260806 [678656ed6c7e]-2
-  type: vless
-  server: 44.227.253.200
-  port: 443
-  uuid: 1439cc9b-8906-45fc-aff0-205df9826cdf
-  udp: true
-  tls: true
-  servername: aws99-11a7.ir-learn.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=lnspu70n21dxyww3i8ka654tpw7fl9i5u5fwsx585nm1fg7m3ndp60rnobzbqgl0
-    headers:
-      Host: ''
-- name: 🇺🇸US_2225|1.4MB/s|M003-260806 [627a39786859]
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  network: ws
-  port: 443
-  server: 54.148.89.32
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
-  ws-opts:
-    headers:
-      Host: ''
-      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; WAS-LX3 Build/HUAWEIWAS-LX3)
-        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
-  xudp: true
-  packet-encoding: xudp
-  servername: aws27-a0b2.ir-learn.com
-- name: 🇺🇸US_1767|2.4MB/s|A004-260618 [83f05386e30b]
-  type: ss
-  server: 173.232.201.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - cipher: aes-256-gcm
-  name: shadowsocks-2175252728
+  name: shadowsocks-1875022945
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.86.50.9
+  server: 45.86.51.18
   type: ss
   udp: true
-- name: 🇺🇸US_184|1.8MB/s|A001-260618 [91e47e1378aa]
+- name: 🇺🇸US_122|1.3MB/s|A004-260618 [bd1e79add0e4]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 188.208.51.18
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_2119|2.8MB/s|M003-260806 [ed2c0fcfa6f8]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.108.116
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_1789|2.3MB/s|A004-260618 [510b45320272]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.36
+  server: 185.230.230.18
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_2117|2.7MB/s|M003-260806 [941a1ad652f3]
+- name: 🇺🇸US_2106|1.3MB/s|A004-260618 [1c81defcb319]
   type: ss
-  server: 15.204.106.100
+  server: 185.230.230.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_1789|2.3MB/s|A004-260618 [510b45320272]-2
-  type: ss
-  server: 173.232.201.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_1772|2.1MB/s|A004-260618 [5b69fddc9d70]
+- name: 🇺🇸US_1677|1.2MB/s|F003-260618 [9eaba65e4691]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 173.232.201.27
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_2217|2.8MB/s|M003-260806 [513950967062]
-  type: ss
-  server: 15.204.106.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_2225|1.4MB/s|M003-260806 [627a39786859]-2
-  type: vless
-  server: 54.148.89.32
-  port: 443
-  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
-  udp: true
-  tls: true
-  servername: aws27-a0b2.ir-learn.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
-    headers:
-      Host: ''
-- name: 🇺🇸US_2217|2.8MB/s|M003-260806 [513950967062]-2
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.176
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_2758|2.9MB/s|M003-260806 [b1f2668274cc]
-  type: ss
-  server: 15.204.106.167
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_2759|2.9MB/s|M003-260806 [4fd483c20cab]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.108.107
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_2758|2.9MB/s|M003-260806 [b1f2668274cc]-2
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.167
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- name: 🇺🇸US_2759|2.9MB/s|M003-260806 [4fd483c20cab]-2
-  type: ss
-  server: 15.204.108.107
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_257|2.2MB/s|A001-260618 [39b018df1707]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.165
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_431|2.0MB/s|F003-260618 [c130680084da]
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.185
+  server: 23.154.136.45
   sub_tag: F003-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909877
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.204.106.185
-  type: ss
-  udp: true
-- name: 🇺🇸US_2120|2.9MB/s|M003-260806 [1b942d375ea7]
+- name: 🇺🇸US_1998|1.2MB/s|A004-260618 [5df6f8f2fb86]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 15.204.108.134
-  sub_tag: M003-260806
+  server: 45.86.51.9
+  sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_2542|2.2MB/s|A004-260618 [89a0eaf44188]
-  alterId: 0
+- name: 🇺🇸US_160|1.3MB/s|B007-260618 [0bfad75a3202]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.51.18
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_1946|1.2MB/s|B007-260618 [c21ff0141cf2]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.104
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_1345|1016KB/s|S001-260618 [f8c718436913]
+  alterId: '0'
   cipher: auto
   network: tcp
   port: 1270
-  server: 15.204.107.31
+  server: 45.86.51.17
   skip-cert-verify: false
-  sub_tag: A004-260618
+  sub_tag: S001-260618
   tls: true
   type: vmess
   udp: true
@@ -221,54 +72,163 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: xmfhlpy.com
-- name: 🇺🇸US_406|2.0MB/s|F003-260618 [1872e5210ed6]
+- name: 🇺🇸US_1148|1.2MB/s|A004-260618 [66e70defeee1]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.86.50.18
-  sub_tag: F003-260618
-  type: ss
-  udp: true
-- name: 🇺🇸US_2119|2.8MB/s|M003-260806 [ed2c0fcfa6f8]-2
-  type: ss
-  server: 15.204.108.116
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_1767|2.4MB/s|A004-260618 [83f05386e30b]-2
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 173.232.201.63
+  server: 142.202.49.69
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: 🇺🇸US_1772|2.1MB/s|A004-260618 [5b69fddc9d70]-2
+- name: 🇺🇸US_2204|1.2MB/s|P002-260618 [2863c519a8a9]
   type: ss
-  server: 173.232.201.27
+  server: 172.111.38.232
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸US_407|2.4MB/s|F003-260618 [c5861f9ce24a]
+- name: 🇺🇸US_2125|1.2MB/s|M003-260806 [1121344c9b5e]
+  type: ss
+  server: 40.160.12.168
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_35|2.6MB/s|R002-260618
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: 🇺🇸US_854|1017KB/s|F003-260618 [5677cad0b5c2]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.86.50.9
+  server: 172.111.38.103
   sub_tag: F003-260618
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252822
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.50.18
-  type: ss
-  udp: true
-- name: 🇺🇸US_839|2.7MB/s|F003-260618 [e0dba468839e]
+- name: 🇺🇸US_772|1.3MB/s|A004-260618 [a087d3ab6e75]
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 15.204.109.149
+  server: 67.220.95.143
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_1784|1.3MB/s|A004-260618 [88179cf23401]
+  type: ss
+  server: 172.111.38.246
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_2204|1.2MB/s|P002-260618 [2863c519a8a9]-2
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.232
+  sub_tag: P002-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2170854297
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.130
+  type: ss
+  udp: true
+- name: 🇺🇸US_2748|1.3MB/s|A004-260618 [dd8ddebdd289]
+  type: ss
+  server: 216.106.176.28
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_2748|1.3MB/s|A004-260618 [dd8ddebdd289]-2
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.176.28
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_2162|1.3MB/s|A004-260618 [5aaaa6700be9]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.27
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_2901|526KB/s|R002-260618 [03d2978930c1]
+  port: 9443
+  server: 149.102.227.91
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇺🇸US_1946|1.2MB/s|B007-260618 [c21ff0141cf2]-2
+  type: ss
+  server: 23.154.136.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_777|1.2MB/s|A004-260618 [6d7508c3329e]
+  type: ss
+  server: 38.86.135.183
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_777|1.2MB/s|A004-260618 [6d7508c3329e]-2
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.86.135.183
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_2308|1.2MB/s|A004-260618 [c2762b363b0f]
+  type: ss
+  server: 67.220.95.74
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_2511|1.2MB/s|M003-260806 [6c4d8790c4f0]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.54
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- name: 🇺🇸US_834|1.2MB/s|F003-260618 [3b5128eff931]
+  type: ss
+  server: 172.111.38.211
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸US_1811|1.2MB/s|A004-260618 [50a2078b5eb3]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.95.197
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_386|1.1MB/s|A004-260618 [fbd42f8d4d7e]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.176.109
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- name: 🇺🇸US_846|1.3MB/s|F003-260618 [0ad1c39d35db]
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.111.38.237
   sub_tag: F003-260618
   type: ss
   udp: true
@@ -276,36 +236,36 @@ proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸US_2129|1.4MB/s|M003-260806 [678656ed6c7e]
-  - 🇺🇸US_2129|1.4MB/s|M003-260806 [678656ed6c7e]-2
-  - 🇺🇸US_2225|1.4MB/s|M003-260806 [627a39786859]
-  - 🇺🇸US_1767|2.4MB/s|A004-260618 [83f05386e30b]
-  - shadowsocks-2175252728
-  - 🇺🇸US_184|1.8MB/s|A001-260618 [91e47e1378aa]
-  - 🇺🇸US_2119|2.8MB/s|M003-260806 [ed2c0fcfa6f8]
-  - 🇺🇸US_1789|2.3MB/s|A004-260618 [510b45320272]
-  - 🇺🇸US_2117|2.7MB/s|M003-260806 [941a1ad652f3]
-  - 🇺🇸US_1789|2.3MB/s|A004-260618 [510b45320272]-2
-  - 🇺🇸US_1772|2.1MB/s|A004-260618 [5b69fddc9d70]
-  - 🇺🇸US_2217|2.8MB/s|M003-260806 [513950967062]
-  - 🇺🇸US_2225|1.4MB/s|M003-260806 [627a39786859]-2
-  - 🇺🇸US_2217|2.8MB/s|M003-260806 [513950967062]-2
-  - 🇺🇸US_2758|2.9MB/s|M003-260806 [b1f2668274cc]
-  - 🇺🇸US_2759|2.9MB/s|M003-260806 [4fd483c20cab]
-  - 🇺🇸US_2758|2.9MB/s|M003-260806 [b1f2668274cc]-2
-  - 🇺🇸US_2759|2.9MB/s|M003-260806 [4fd483c20cab]-2
-  - 🇺🇸US_257|2.2MB/s|A001-260618 [39b018df1707]
-  - 🇺🇸US_431|2.0MB/s|F003-260618 [c130680084da]
-  - shadowsocks-2174909877
-  - 🇺🇸US_2120|2.9MB/s|M003-260806 [1b942d375ea7]
-  - 🇺🇸US_2542|2.2MB/s|A004-260618 [89a0eaf44188]
-  - 🇺🇸US_406|2.0MB/s|F003-260618 [1872e5210ed6]
-  - 🇺🇸US_2119|2.8MB/s|M003-260806 [ed2c0fcfa6f8]-2
-  - 🇺🇸US_1767|2.4MB/s|A004-260618 [83f05386e30b]-2
-  - 🇺🇸US_1772|2.1MB/s|A004-260618 [5b69fddc9d70]-2
-  - 🇺🇸US_407|2.4MB/s|F003-260618 [c5861f9ce24a]
-  - shadowsocks-2175252822
-  - 🇺🇸US_839|2.7MB/s|F003-260618 [e0dba468839e]
+  - shadowsocks-1875022945
+  - 🇺🇸US_122|1.3MB/s|A004-260618 [bd1e79add0e4]
+  - 🇺🇸US_2106|1.3MB/s|A004-260618 [1c81defcb319]
+  - 🇺🇸US_1677|1.2MB/s|F003-260618 [9eaba65e4691]
+  - 🇺🇸US_1998|1.2MB/s|A004-260618 [5df6f8f2fb86]
+  - 🇺🇸US_160|1.3MB/s|B007-260618 [0bfad75a3202]
+  - 🇺🇸US_1946|1.2MB/s|B007-260618 [c21ff0141cf2]
+  - 🇺🇸US_1345|1016KB/s|S001-260618 [f8c718436913]
+  - 🇺🇸US_1148|1.2MB/s|A004-260618 [66e70defeee1]
+  - 🇺🇸US_2204|1.2MB/s|P002-260618 [2863c519a8a9]
+  - 🇺🇸US_2125|1.2MB/s|M003-260806 [1121344c9b5e]
+  - 🇺🇸US_35|2.6MB/s|R002-260618
+  - 🇺🇸US_854|1017KB/s|F003-260618 [5677cad0b5c2]
+  - 🇺🇸US_772|1.3MB/s|A004-260618 [a087d3ab6e75]
+  - 🇺🇸US_1784|1.3MB/s|A004-260618 [88179cf23401]
+  - 🇺🇸US_2204|1.2MB/s|P002-260618 [2863c519a8a9]-2
+  - shadowsocks-2170854297
+  - 🇺🇸US_2748|1.3MB/s|A004-260618 [dd8ddebdd289]
+  - 🇺🇸US_2748|1.3MB/s|A004-260618 [dd8ddebdd289]-2
+  - 🇺🇸US_2162|1.3MB/s|A004-260618 [5aaaa6700be9]
+  - 🇺🇸US_2901|526KB/s|R002-260618 [03d2978930c1]
+  - 🇺🇸US_1946|1.2MB/s|B007-260618 [c21ff0141cf2]-2
+  - 🇺🇸US_777|1.2MB/s|A004-260618 [6d7508c3329e]
+  - 🇺🇸US_777|1.2MB/s|A004-260618 [6d7508c3329e]-2
+  - 🇺🇸US_2308|1.2MB/s|A004-260618 [c2762b363b0f]
+  - 🇺🇸US_2511|1.2MB/s|M003-260806 [6c4d8790c4f0]
+  - 🇺🇸US_834|1.2MB/s|F003-260618 [3b5128eff931]
+  - 🇺🇸US_1811|1.2MB/s|A004-260618 [50a2078b5eb3]
+  - 🇺🇸US_386|1.1MB/s|A004-260618 [fbd42f8d4d7e]
+  - 🇺🇸US_846|1.3MB/s|F003-260618 [0ad1c39d35db]
   url: https://www.gstatic.com/generate_204
   interval: 300
 rules:
